@@ -14,6 +14,15 @@ YesWorkflow(YW) is a scientific workflow management system that captures prospec
 
 Remember in Week 4, we learnt how to construct, add and remove dictionaries in Python. We will create a workflow graph that shows what parameters are used and how these function are related with parameters.
 
+### What can we get out of YesWorkflow graph
+
+![wholegraph](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/combine.png)
+
+In this YesWorkflow Graph, yellow box represents data, and green box represents computational steps (in our case, it represents every function). We can clearly see the inputs and outputs of every function. For example, we can use keys and values to construct a dictionary. We can add/remove a second dictionary from the first dictionary by useing an existing dictionary and a new dictionary as input, and it would generate an updated dictionary, etc.
+
+By using this kind of workflow graph, we can easy understand and functionality of the whole workflow by reading the title, and more importantly, we can know what's the global inputs and outputs by looking at arrows pointing towards/outwards the board, the intermediate data products(yellow box), and computational steps to produce each data product. Instead of thinking functions as separate parts of the homework, we combine them into a whole picture, and reveals how these computational steps are connected by this workflow graph.
+
+### How to generate the visualization
 
 1. set up
 
