@@ -173,7 +173,7 @@ By using this kind of workflow graph, we can easy understand and functionality o
 
     ![wholegraph](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/combine.png)
     
-6. Unfortunately, there's no save image option yet on this site. If you have Graphviz installed on your computer, you can save the dot file to your local computer and run the following command:
+6. Unfortunately, there's no save image option yet on this site. If you have Graphviz installed on your computer, you can save the dot file to your local computer and run the following command. Please check out [YesWorkflow Github page](https://github.com/yesworkflow-org/yw-prototypes/tree/master) for more detail information.
 
 
     ```
