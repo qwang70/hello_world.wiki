@@ -8,7 +8,7 @@ Then here comes the question: is there an easy way to understand our final goal,
 
 ## YesWorkflow 
 
-YesWorkflow(YW) is a scientific workflow management system that captures prospective provenance. YesWorkflow is language independent, meaning it can be used in any programming language. In this tutorial, we will use Python, because this course mainly focuses on Python. Users only need to mark their codes with simple YesWorkflow annotation, and YW will generate a workflow graph for the script. The github page of YesWorkflow is over [here](https://github.com/yesworkflow-org/yw-prototypes/tree/master). It contains details for installation and usage. Now There's also an online version for YesWorkflow. We will use this [YesWorkflow Editor](try.yesworkflow.org) in our tutorial.
+YesWorkflow(YW) is a scientific workflow management system that captures prospective provenance. YesWorkflow is language independent, meaning it can be used in any programming language. In this tutorial, we will use Python, because this course mainly focuses on Python. Users only need to mark their codes with simple YesWorkflow annotation, and YW will generate a workflow graph for the script. The Github page of YesWorkflow is over [here](https://github.com/yesworkflow-org/yw-prototypes/tree/master). It contains details for installation and usage. Now There's also an online version for YesWorkflow. We will use this [YesWorkflow Editor](try.yesworkflow.org) in our tutorial.
 
 ## Example: Dictionary Operation in Homework 4 Problem 3
 
@@ -18,7 +18,7 @@ Remember in Week 4, we learnt how to construct, add and remove dictionaries in P
 
 ![wholegraph](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/combine.png)
 
-In this YesWorkflow Graph, yellow box represents data, and green box represents computational steps (in our case, it represents every function). We can clearly see the inputs and outputs of every function. For example, we can use keys and values to construct a dictionary. We can add/remove a second dictionary from the first dictionary by useing an existing dictionary and a new dictionary as input, and it would generate an updated dictionary, etc.
+In this YesWorkflow Graph, yellow box represents data, and green box represents computational steps (in our case, it represents every function). We can clearly see the inputs and outputs of every function. For example, we can use keys and values to construct a dictionary. We can add/remove a second dictionary from the first dictionary by using an existing dictionary and a new dictionary as input, and it would generate an updated dictionary, etc.
 
 By using this kind of workflow graph, we can easy understand and functionality of the whole workflow by reading the title, and more importantly, we can know what's the global inputs and outputs by looking at arrows pointing towards/outwards the board, the intermediate data products(yellow box), and computational steps to produce each data product. Instead of thinking functions as separate parts of the homework, we combine them into a whole picture, and reveals how these computational steps are connected by this workflow graph.
 
@@ -80,7 +80,7 @@ By using this kind of workflow graph, we can easy understand and functionality o
 
     ![first](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/firstBlock.png)
 
-    You can then see from the right side of the page, a simple workflow box showes up. Now from the graph, we know what's the goal of the python script on the left side, but we would like to know some more internal steps of the script. We'll add some details in our next step. 
+    You can then see from the right side of the page, a simple workflow box shows up. Now from the graph, we know what's the goal of the python script on the left side, but we would like to know some more internal steps of the script. We'll add some details in our next step. 
 
 3. Mark the functions
 
@@ -169,7 +169,7 @@ By using this kind of workflow graph, we can easy understand and functionality o
 
     ![second](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/secondBlock.png)
 
-5. Repeat step 3 and 4 and mark all your functions and internal steps. A complete YesWorkflow annoted Python script can be found over [here](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/info490.py). If you click "Across" mode at the right bottom corner, YesWorkflow would generate the following workflow graph:
+5. Repeat step 3 and 4 and mark all your functions and internal steps. A complete YesWorkflow annotatd Python script can be found over [here](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/info490.py). If you click "Across" mode at the right bottom corner, YesWorkflow would generate the following workflow graph:
 
     ![wholegraph](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/combine.png)
     
@@ -183,3 +183,5 @@ By using this kind of workflow graph, we can easy understand and functionality o
     ```
 
     ![save](https://raw.githubusercontent.com/wiki/qwang70/hello_world/graph/save.png)
+
+If you have any question regarding this tutorial, please contact Qiwen Wang(qwang70@illinois.edu).
